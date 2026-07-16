@@ -1,0 +1,7 @@
+Evento: se registra un nuevo reporte en el sistema.
+
+Acción: se activa un flujo en n8n y se envía un mensaje a Telegram.
+
+Mensaje: "Nuevo reporte recibido. Revisar sistema y confirmar seguimiento."
+
+Información que no debe enviarse por seguridad: nombres completos, documentos de identidad, direcciones, teléfonos, claves o cualquier dato sensible.

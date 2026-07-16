@@ -1,0 +1,10 @@
+Las dos tareas del backlog que haría primero son:
+1. Registrar una incidencia.
+2. Recibir una alerta en Telegram.
+
+Las elijo porque son la base del flujo: sin registro no hay evidencia y sin alerta no se activa la respuesta rápida.
+
+Para mí una tarea está terminada cuando:
+- Funciona correctamente.
+- Fue probada con un ejemplo simple.
+- Quedó registrada en Git con su descripción.

@@ -1,0 +1,8 @@
+Las metodologías ágiles ayudan a organizar mejor el trabajo porque dividen el proyecto en pasos claros y realizables.
+Permiten revisar avances de forma continua y ajustar prioridades según lo que más necesita la comunidad.
+La automatización reduce la carga manual y evita que se pierdan alertas o seguimientos importantes.
+Herramientas como Telegram facilitan la comunicación rápida entre actores y voluntarios.
+También ayudan a mantener a la comunidad informada sin depender de reuniones largas o procesos lentos.
+Cuando se combina agilidad, trazabilidad y automatización, el proceso se vuelve más transparente.
+Eso mejora la confianza de las personas que participan y la capacidad de responder oportunamente.
+En resumen, estas prácticas fortalecen la coordinación, la participación ciudadana y la calidad del seguimiento.
